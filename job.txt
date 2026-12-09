@@ -99,3 +99,14 @@ API与后端逻辑
 9700KF + 3090 + 128G + 1T
 Strata + Qwen3.8-Flash-Next_Q4_K_XL
 32K上下文，工作期间内存114G，显存19G，GPU和CPU在工作时均95%+占用率，交替100%，基本可以达到40Tok/s了。
+==========================================================
+1：MLP，多层感知机，公式 h=σ(Wx+b)h=σ(Wx+b)。
+2：CNN, 卷积神经网络，图像（I）和卷积核（K）的相乘相加
+3：ResNet，残差网络，公式：y=x+F(x)y=x+F(x)
+4：RNN，循环神经网络，公式：ht=tanh⁡(Wht−1+Uxt+b)ht​=tanh(Wht−1​+Uxt​+b)
+5：Transformer，注意力机制。Attention(Q,K,V)
+6，GNN图神经网络，公式：hi(l+1)=σ(W⋅mean(hu(l)))hi(l+1)​=σ(W⋅mean(hu(l)​))
+7，Autoencoder,自编码器，公式：z=f(x)z=f(x) 压缩，x^=g(z)x^=g(z) 还原，Loss 算差值
+8，GAN 生成对抗网络，一个 minmax 博弈公式
+9，Diffusion，扩散模型，正向过程是给图像不断加噪点（变成一团模糊），反向过程是让 AI 学习“怎么一步步把噪点擦掉还原成清晰的图
+10， U-net, 它是 CNN 和 Autoencoder 的结合体。不仅能认出“图里有个细胞”，还能精确画出细胞的边界在哪
